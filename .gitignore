@@ -4,6 +4,10 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+
+application-local.yml
+TestAPIKey.java
+
 ### STS ###
 .apt_generated
 .classpath

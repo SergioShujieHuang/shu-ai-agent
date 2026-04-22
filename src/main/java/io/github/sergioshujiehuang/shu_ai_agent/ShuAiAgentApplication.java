@@ -6,8 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class ShuAiAgentApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(ShuAiAgentApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(ShuAiAgentApplication.class, args);
+    }
 }
